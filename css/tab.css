@@ -1,0 +1,89 @@
+/* initial design  */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+/* body design  */
+
+/* main design  */
+
+#mainSection #leftDiv{
+    width: 100%;
+    border: 2px solid white;
+}
+
+#mainSection #rightDiv{
+    display: none;
+}
+
+#imageDiv{
+    margin: 10px;
+    padding: 5px;
+}
+
+#miniImgDiv{
+    display: none;
+}
+
+
+/* map section design  */
+#mapDiv{
+    flex-direction: column;
+    align-items: center;
+}
+
+
+/* vacation card design  */
+
+.card {
+        width: 42%;  
+    }
+
+
+.cardRow{
+    flex-wrap: wrap;
+
+}
+
+
+/* footer design  */
+
+.fList{
+    width: 30%;
+}
+
+
+#footerLists{
+    flex-wrap: wrap;
+}
+
+
+footer {
+    height: 880px;
+}
+
+#footerDiv {
+    height: 880px;
+}
+
+#colorDiv {
+    height: 880px;
+}
+
+
+
+
+
+
+
+
+
+
+

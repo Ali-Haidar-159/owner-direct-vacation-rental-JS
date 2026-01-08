@@ -1,0 +1,608 @@
+/* Global adjustments for mobile */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-size: 14px;
+    overflow-x: hidden;
+}
+
+#mainDiv {
+    padding: 0;
+    overflow-x: hidden;
+}
+
+button:hover{
+    cursor: pointer;
+    opacity: 0.6;
+}
+
+/*   Header / Navbar Section  */
+
+#navbar{
+    justify-content: space-between;
+}
+
+#navbar #buttonDiv {
+    display: flex;
+    width: 100%;
+    gap: 10px;
+    justify-content: end;
+}
+
+#buttonDiv button , #navbar #navbarBtn2{
+    background-color: transparent;
+    color: white;
+    border: none;
+}
+
+.btn-text {
+        display: none; 
+    }
+.btn-icon {
+        display: inline; 
+        font-size: 20px; 
+    }
+
+/*    Main Section     */
+
+#mainSection {
+    flex-direction: column;
+    padding: 0;
+    margin: 0;
+}
+
+#mainSection #leftDiv {
+    flex: 1;
+    padding: 15px;
+    width: 100%;
+}
+
+#imageDiv{
+    display: none;
+}
+
+/* Links section */
+
+#links {
+    font-size: 11px;
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
+
+#heroHeadin {
+    font-size: 20px;
+    margin-top: 15px;
+    line-height: 1.4;
+}
+
+/* Image Section   */
+
+
+#imageDiv {
+    flex-direction: column;
+    height: auto;
+    margin: 10px 0;
+}
+
+
+#miniImgDiv ,#mainSection #rightDiv  {
+    display: none;
+}
+
+#seeMoreBtn{
+    display: none;
+}
+
+
+/*    Beachfront Section  */
+
+#beachfrontDiv {
+    margin: 25px 0;
+}
+
+#beachfrontDiv h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+#beachfrontDiv p {
+    font-size: 14px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/*     Green Section     */
+
+#greenDiv {
+    flex-direction: column;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+#greenDiv p {
+    border-left: none;
+    padding: 10px 0 0 0;
+    font-size: 13px;
+}
+
+#greenDiv img {
+    height: 50px;
+    width: 50px;
+}
+
+/*    Highlights Section   */
+
+#highlightsDiv {
+    margin: 25px 0;
+}
+
+#highlightsDiv h2 {
+    font-size: 18px;
+}
+
+#highlightsDiv #highlightsCardDiv .topDiv {
+    flex-direction: column;
+}
+
+#highlightsDiv #highlightsCardDiv .topDiv div {
+    width: 100%;
+    margin: 5px 0;
+}
+
+#highlightsDiv #highlightsCardDiv .topDiv div h3 {
+    font-size: 16px;
+}
+
+#highlightsDiv #highlightsCardDiv .topDiv div p {
+    font-size: 13px;
+}
+
+/*    Amenities Section      */
+
+#amenitiesDiv {
+    margin: 25px 0;
+    padding: 15px;
+}
+
+#amenitiesDiv h3 {
+    font-size: 18px;
+}
+
+#amenitiesDiv p {
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+#amenitiesFeatureDiv,#facilityDiv #allFacilities {
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.featureDiv {
+    width: 40%;
+    padding: 5px 0;
+}
+
+.featureDiv .feature {
+    display: block;
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+/*      Map Section   */
+
+#mapDiv {
+    flex-direction: column;
+    margin-top: 25px;
+    margin-bottom: 20px;
+}
+
+#mapLeftDiv {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+#mapRightDiv {
+    width: 100%;
+}
+
+#mapRightDiv iframe {
+    width: 100%;
+    height: 250px;
+}
+
+.miniDivs h3 {
+    font-size: 16px;
+}
+
+.miniDivs p {
+    font-size: 13px;
+}
+
+/*    Booking Section    */
+
+#bookingDiv {
+    margin: 25px 0;
+    padding: 15px;
+}
+
+#bookingDiv h2 {
+    font-size: 18px;
+}
+
+#bookingDiv ul {
+    padding: 10px 0 10px 20px;
+}
+
+#bookingDiv ul li {
+    font-size: 13px;
+    margin: 5px 0;
+}
+
+/*   Policy Section     */
+
+#policyDiv {
+    margin-top: 20px;
+    padding: 15px;
+}
+
+#policyDiv h2 {
+    font-size: 18px;
+}
+
+.allPolicy {
+    flex-direction: column;
+}
+
+.singlePolicy {
+    width: 100%;
+    margin-top: 10px;
+    padding: 10px 0;
+}
+
+.singlePolicy h3 {
+    font-size: 16px;
+}
+
+.singlePolicy p {
+    font-size: 13px;
+}
+
+/*       Guest Section      */
+
+#guestDiv {
+    margin-top: 20px;
+    padding: 10px;
+}
+
+#guestDivHeader h2 {
+    font-size: 18px;
+}
+
+#guestDivBody {
+    flex-direction: column;
+    gap: 15px;
+}
+
+.guestCard {
+    width: 100%;
+    padding: 15px;
+}
+
+.guestCard h3 {
+    font-size: 15px;
+}
+
+.guestCard p {
+    font-size: 12px;
+}
+
+.progressDiv {
+    flex-wrap: wrap;
+}
+
+.profileDiv img {
+    width: 25px;
+}
+
+#proressbarDiv {
+    margin: 20px 10px;
+}
+
+/*  Augustine Section   */
+
+#augustineDiv {
+    margin-top: 20px;
+    padding: 15px;
+}
+
+#augustineDiv h2 {
+    font-size: 18px;
+}
+
+#allAugustine {
+    flex-direction: column;
+}
+
+.augustines {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.augustines h3 {
+    font-size: 16px;
+}
+
+.aug {
+    margin: 5px 0;
+    padding: 8px 5px;
+    font-size: 13px;
+}
+
+/*  Vacation Card Section  */
+
+#vacationCardDiv {
+    margin-top: 25px;
+    padding: 10px;
+}
+
+#vacationCardDiv h2 {
+    font-size: 18px;
+}
+
+.card {
+    width: 40%;
+    margin: 10px 0;
+}
+
+#allCards {
+    width: 100%;
+}
+
+.cardRow {
+    flex-wrap: wrap;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.card-info h2 {
+    font-size: 16px;
+}
+
+.card-info p {
+    font-size: 13px;
+}
+
+.rating {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+}
+
+.rating p {
+    font-size: 13px;
+}
+
+.check-dates {
+    width: 100%;
+    padding: 10px;
+}
+
+#rentalBtn {
+    width: 90%;
+    margin: 15px auto;
+    padding: 12px;
+    font-size: 14px;
+}
+
+/* Right Sidebar  */
+
+.availability-card {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.availability-card h2 {
+    font-size: 22px;
+}
+
+.availability-card #dateDiv {
+    flex-direction: column;
+}
+
+.availability-card #dateDiv > div {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.booking-details label {
+    font-size: 13px;
+}
+
+.booking-details input,.booking-details select {
+    padding: 10px;
+    font-size: 14px;
+}
+
+.check-availability {
+    padding: 12px;
+    font-size: 15px;
+}
+
+.notice {
+    font-size: 11px;
+}
+
+/*    Footer Section  */
+
+
+#footerDiv {
+    height: auto;
+}
+
+#colorDiv {
+    height: auto;
+    padding: 30px 20px;
+}
+
+footer a img {
+    width: 200px;
+    height: auto;
+}
+
+#footerNav {
+    padding: 20px 0;
+}
+
+#footerNav ul {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        padding: 0;
+    }
+
+#footerNav ul li {
+    display: block;
+    margin: 0;
+}
+
+#footerText p {
+    font-size: 14px;
+    text-align: center;
+}
+
+#footerLists {
+    flex-wrap: wrap;
+}
+
+.fList {
+    width: 50%;
+}
+
+.fList ul li {
+    font-size: 12px;
+    margin: 5px 0;
+}
+
+.fList ul li:nth-child(1) {
+    font-size: 14px;
+}
+
+#footerNav2 ul {
+    text-align: center;
+}
+
+#footerNav2 ul li {
+    margin: 10px 0;
+    font-size: 12px;
+}
+
+#footerEnd {
+    flex-direction: column-reverse;
+    gap: 20px;
+    padding: 15px 0;
+    text-align: center;
+}
+
+#footerEnd img {
+    width: 80px;
+    margin: 0 auto;
+}
+
+#footerEnd p {
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+
+
+/* slider design */
+
+#imageDiv {
+    flex-direction: column;
+    height: auto;
+    margin: 10px 0;
+    padding: 0;
+}
+
+.slider-container {
+    display: block;
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.slider-wrapper {
+    display: flex;
+    transition: transform 0.3s ease-in-out;
+    touch-action: pan-y pinch-zoom;
+}
+
+.slider-slide {
+    min-width: 100%;
+    height: 300px;
+}
+
+.slider-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.slider-dots {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 8px;
+    z-index: 10;
+}
+
+.slider-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.5);
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.slider-dot.active {
+    background-color: white;
+    width: 10px;
+    height: 10px;
+}
+
+.slider-counter {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+    z-index: 10;
+}
+
+/* other */
+.grayHr {
+    margin: 15px 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+html,body {
+    overflow-x: hidden;
+    max-width: 100%;
+}

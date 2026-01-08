@@ -1,0 +1,870 @@
+/* initial design  */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+    
+}
+
+/* global design  */
+
+.grayHr{
+    color: rgb(179, 177, 177 , 0.6);
+}
+
+button:hover{
+    cursor: pointer;
+}
+
+
+/* body design  */
+
+#mainDiv{
+    overflow: auto;
+    padding: 0px 15px 0 0;
+}
+
+/* header design  */
+
+#navbar{
+    width: 100%;
+    height: 80px;
+    padding: 15px 30px;
+    background-color: rgb(26, 25, 97);
+    display: flex;
+    justify-content: space-between;
+}
+
+#navbar #logoDiv a {
+
+    color: white;
+    text-decoration: none;
+
+}
+
+#navbar button{
+    padding: 10px;
+}
+
+#navbar #navbarBtn2{
+    background-color: aquamarine;
+}
+
+.btn-icon {
+    display: none; 
+}
+
+/* main section design  */
+
+#mainSection{
+    display: flex;
+    padding: 3px;
+    margin: 5px;
+    width: 100%;
+    justify-content: center;
+    
+
+}
+
+#mainSection #leftDiv{
+    flex: 3;
+    padding: 15px;
+}
+
+#mainSection #leftDiv a{
+    text-decoration: none;
+}
+
+#mainSection #rightDiv{
+    padding: 10px;
+    flex: 1;
+}
+
+#imageDiv{
+    width: 100%;
+    height: 400px;
+    display: flex;
+    margin: 10px;
+    padding: 5px;
+    position: relative;
+}
+#bigImg img{
+    height: 100%;
+}
+#miniImgDiv{
+    display: flex;
+    flex-direction: column;
+    margin-left: 5px;
+    gap: 5px;
+}
+#miniImgDiv img{
+    height: 50%;
+}
+#beachfrontDiv{
+    margin: 35px 0px;
+}
+#seeMoreBtn{
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    padding: 10px 20px;
+    background-color: white;
+    border: 1px solid #222;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background-color 0.2s;
+}
+
+
+#seeLessBtn{
+    display: none;
+}
+
+#moreText{
+    display: none;
+}
+
+
+/* Modal Styles */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    overflow: hidden; 
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 5% auto;
+    padding: 20px;
+    border-radius: 10px;
+    width: 80%;
+    max-width: 1000px;
+    max-height: 70vh; 
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    line-height: 20px;
+}
+
+.close:hover,
+.close:focus {
+    color: #000;
+}
+
+.modal-content h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.modal-images {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 15px;
+    overflow-y: auto; 
+    padding-right: 10px;
+}
+
+.modal-images img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.2s;
+}
+
+#guests{
+    margin: 10px 0px; 
+    padding: 10px; 
+    background-color: antiquewhite; 
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#guests:hover{
+    opacity: 0.8;
+}
+
+#resultDiv{
+    margin: 10px 0px; 
+    padding: 3px;
+    text-align: center;
+    
+}
+
+/* green div section design  */
+
+
+#greenDiv{
+    display: flex;
+    align-items:center ;
+    margin-top: 15px;
+    gap: 15px;
+    border: 1px solid green;
+    padding: 15px;
+    background-color: rgb(118, 255, 152 , 0.4);
+    border-radius: 10px;
+}
+
+#greenDiv p {
+    border-left: 0.5px solid gray;
+    padding: 6px;
+}
+
+#greenDiv img{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    
+}
+
+/* highlights section design  */
+
+#highlightsDiv{
+    margin: 35px 0px;
+}
+
+#highlightsDiv #highlightsCardDiv .topDiv{
+    display: flex;
+    align-items: center;
+}
+
+#highlightsDiv #highlightsCardDiv .topDiv div{
+
+    padding: 10px;
+    width: 100%;
+    margin: 5px;
+    background-color: rgba(75, 99, 165, 0.4);
+    border-radius: 10px;
+
+}
+
+#highlightsDiv #highlightsCardDiv .topDiv div h3{
+    font-weight: lighter;
+}
+
+#highlightsDiv #highlightsCardDiv .topDiv div p{
+    font-size: 15px;
+}
+
+/* amenties section design  */
+
+#amenitiesDiv{
+    margin: 35px 0px;
+    padding: 13px;
+    border: 1.5px solid rgb(54, 54, 175 , 0.4);
+    border-radius: 10px;
+}
+
+#amenitiesDiv #amenitiesFeatureDiv , #facilityDiv #allFacilities{
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    
+}
+
+.featureDiv{
+    display: flex;
+    flex-direction: column;
+    padding: 5px;
+}
+
+#facilityDiv{
+    margin-top: 10px;
+}
+
+/* map section design */
+
+#mapDiv{
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 35px;
+    margin-bottom: 25px;
+}
+
+#mapLeftDiv{
+
+    padding: 8px;
+    background-color: rgb(86, 230, 255 , 0.4);
+    border-radius: 10px;
+}
+
+#mapRightDiv{
+    border: 1px solid gray;
+    border-radius: 10px;
+}
+
+.miniDivs{
+    margin-bottom: 10px;
+}
+
+/* booking section design  */
+
+#bookingDiv{
+    margin: 35px 0px;
+    padding: 10px;
+    border: 1px solid blue;
+    border-radius: 10px;
+}
+
+#bookingDiv ul{
+    padding: 10px;
+}
+
+
+/* policy section design  */
+
+#policyDiv{
+    margin-top: 20px;
+    padding: 10px;
+    background-color: rgb(99, 136, 236,0.1);
+    border-radius: 10px;
+    border: 1px solid rgb(99,136,236,0.4);
+}
+
+.allPolicy{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+}
+
+.singlePolicy{
+    display: flex;
+    flex-direction: column;
+    margin-top: 15px;
+    padding: 10px;
+    flex: 1;
+}
+
+/* guest section design  */
+
+#guestDiv{
+    margin-top: 25px;
+    padding: 10px;
+}
+
+#guestDivHeader{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+#guestDivBody{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 10px;
+
+}
+
+.guestCard{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border: 1px solid green;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.progressDiv{
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.profileDiv{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.profileDiv img{
+    width: 30px;
+    border-radius: 50px;
+}
+
+#proressbarDiv{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 25px;
+}
+
+
+/* augustine design  */
+
+#augustineDiv{
+    margin-top: 25px;
+    padding: 10px;
+    background-color: rgb(147, 207, 255,0.3);
+    border-radius: 10px;
+    border: 1px solid rgb(147, 207, 255,0.5);;
+}
+
+#allAugustine{
+    margin: 5px;
+    display: flex;
+
+}
+
+.augustines{
+
+    display: flex;
+    flex-direction: column;
+}
+
+.aug{
+    margin: 6px;
+    border-bottom: 1px solid gray;
+    padding: 5px;
+}
+
+
+/* vacation card design  */
+
+.card {
+    width: 250px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #fff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin: 10px;
+    position: relative; 
+}
+#allCards{
+    display: flex;
+    flex-direction: column;
+}
+.cardRow{
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-evenly;
+    margin-top: 15px;
+}
+.card img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+.card-info {
+    padding: 15px;
+}
+.card-info h2 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+.card-info p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 10px;
+}
+.rating{
+    display: flex;
+    justify-content: space-between;
+}
+.rating p {
+    font-size: 14px;
+}
+.check-dates {
+    background-color: #00aaff;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+.card button{
+    background-color: rgb(29, 92, 71);
+    font-weight: bold;
+    border-radius: 20px;
+}
+.card:hover{
+    opacity: 0.8;
+    cursor: pointer;
+}
+#rentalBtn{
+    background-color: white;
+    color: rgb(29,92,71);
+    border-radius: 20px;
+    font-weight: bold;
+    border: 2px solid rgb(29,92,71);
+    padding: 10px;
+    display: block;
+    margin: 10px auto; 
+}
+
+.favorite-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: white;
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    z-index: 10;
+    transition: transform 0.2s;
+}
+
+.favorite-btn:hover {
+    transform: scale(1.1);
+}
+
+.favorite-btn i {
+    font-size: 20px;
+    color: #ccc;
+    transition: color 0.2s;
+}
+
+.favorite-btn.active i {
+    color: #ff0000;
+}
+
+
+/* right div design  */
+
+
+.availability-card {
+    width: 100%;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 6px 6px rgba(0, 0, 0, 0.2);
+    font-family: Arial, sans-serif;
+}
+
+#guests:hover{
+    background-color: #ffaeae;
+}
+
+.availability-card #dateDiv{
+    display: flex;
+    justify-content: space-between;
+}
+
+.availability-card h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #00aaff; 
+}
+
+.avg-per-night {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.booking-details label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+    color: #333;
+}
+
+.booking-details input, 
+.booking-details select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.check-availability {
+    width: 100%;
+    padding: 10px;
+    background-color: #00aaff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.check-availability:hover {
+    background-color: #0088cc;
+}
+
+.notice {
+    font-size: 12px;
+    color: #777;
+    text-align: center;
+    margin-top: 15px;
+}
+
+
+/* Button Style */
+#guestsBtn {
+    padding: 10px 20px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#guestsBtn:hover {
+    border-color: #222;
+}
+
+/* Modal Styles */
+.modalG {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    overflow: hidden;
+}
+
+.modal-contentG {
+    background-color: white;
+    margin: 10% auto;
+    padding: 30px;
+    border: 2px solid #0066a1;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 500px;
+    position: relative;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.close{
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #333;
+    line-height: 20px;
+}
+
+.closeG{
+    cursor: pointer;
+}
+
+.close:hover {
+    color: #000;
+}
+
+.guest-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.guest-row:last-child {
+    border-bottom: none;
+}
+
+.guest-row label {
+    font-size: 18px;
+    font-weight: 500;
+    color: #333;
+}
+
+.counter {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.counter button {
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 5px;
+    background-color: #00d4aa;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s;
+}
+
+.counter button:hover {
+    background-color: #00b894;
+}
+
+.counter button:disabled {
+    background-color: #ddd;
+    cursor: not-allowed;
+}
+
+.counter span {
+    font-size: 18px;
+    font-weight: 500;
+    min-width: 30px;
+    text-align: center;
+}
+
+#okBtn{
+    padding: 16px;
+    width: 80%;
+    background-color: #39665d;
+    border: none;
+    margin: 20px auto;
+    display: block;
+    font-weight: bold;
+    font-size: 1rem;
+    color: white;
+    border-radius: 10px;
+}
+
+
+/* footer design  */
+
+footer {
+    margin-top: 30px;
+    position: relative;
+    height: 700px;
+}
+
+#footerDiv {
+    background-image: url("../asset/image2.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 700px;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 500;
+}
+
+#colorDiv {
+    background-color: rgba(1, 11, 27, 0.7);
+    height: 700px;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 600;
+    padding: 50px;
+    color: white;
+}
+
+footer a img{
+    height: 100%;
+    width: 320px;
+}
+
+#footerNav{
+    border-bottom: 0.4px solid rgb(206, 197, 197,0.4);
+    padding: 30px 0px 0px 0px ;
+    margin-bottom: 20px;
+}
+
+#footerNav ul{
+    margin-bottom: 20px;
+}
+
+#footerNav ul li{
+    display: inline;
+    padding: 5px;
+    margin: 3px;
+    list-style-type: none;
+    font-size: 12px;
+}
+
+#footerText p{
+    font-size: 18px;
+    
+}
+
+.fList{
+    margin-bottom: 20px;
+}
+
+
+.fList ul li{
+    list-style-type: none;
+    font-size: 12px;
+}
+
+.fList ul li:nth-child(1){
+    text-transform: uppercase;
+    font-size: 1rem;
+    color: tomato;
+    margin-bottom: 12px;
+}
+
+#footerLists{
+    display: flex;
+    justify-content: space-between;
+}
+
+
+#footerNav2 ul li{
+    display: inline;
+    padding: 5px;
+    margin: 3px;
+    font-size: 10px;
+}
+
+
+#footerNav2 ul li a{
+    color: white;
+    text-decoration: none;
+}
+
+#footerEnd{
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+}
+
+#footerEnd img{
+    width: 100px;
+}
+
+
+
+
+/* ********* */
+
+.slider-container {
+    display: none;
+}
